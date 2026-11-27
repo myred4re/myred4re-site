@@ -1,0 +1,126 @@
+{
+  "note": "Ferrari-era figures verified from the Jolpica F1 API (Ergast-compatible official results and standings). Championship clinch context for a few famous races is the widely recorded title-deciding event of that season.",
+  "source": "https://api.jolpi.ca/ergast/f1/drivers/michael_schumacher/",
+  "moments": [
+    {
+      "id": "72-wins",
+      "title": "72 wins in red",
+      "stat": "72",
+      "statLabel": "Ferrari victories",
+      "text": "Of Michael Schumacher’s 91 Formula 1 wins, 72 came with Ferrari — more than any other driver has scored for the team. The official results list 72 first-place finishes between 1996 and 2006.",
+      "imageId": "msc-f2004-2004"
+    },
+    {
+      "id": "five-titles",
+      "title": "Five in a row",
+      "stat": "2000–04",
+      "statLabel": "World titles with Ferrari",
+      "text": "Schumacher won five consecutive drivers’ championships with Ferrari: 2000, 2001, 2002, 2003, and 2004. Those seasons brought 9, 9, 11, 6, and 13 wins, and championship tallies of 108, 123, 144, 93, and 148 points.",
+      "imageId": "msc-f1-2000-suzuka-trophy"
+    },
+    {
+      "id": "suzuka-2000",
+      "title": "Suzuka, 8 October 2000",
+      "stat": "P1",
+      "statLabel": "From pole in Japan",
+      "text": "Schumacher won the 2000 Japanese Grand Prix from pole at Suzuka. That victory sealed his first World Championship with Ferrari — the Scuderia’s first drivers’ title since 1979 — and opened a run of five straight crowns.",
+      "imageId": "msc-f1-2000-suzuka-trophy"
+    },
+    {
+      "id": "season-2004",
+      "title": "The F2004 season",
+      "stat": "13",
+      "statLabel": "Wins in 2004",
+      "text": "In 2004 Schumacher won 13 of 18 Grands Prix and scored 148 points. It was his fifth straight title with Ferrari, and the most wins he ever took in a single season.",
+      "imageId": "msc-f2004-silverstone-2004"
+    },
+    {
+      "id": "ferrari-record",
+      "title": "A Ferrari-era record book",
+      "stat": "116",
+      "statLabel": "Podiums in red",
+      "text": "Across 181 championship starts for Ferrari, Schumacher took 72 wins, 116 podiums, and 58 pole positions. He also scored 1,066 championship points for the team under the scoring systems of the day.",
+      "imageId": "msc-248-monaco-2006"
+    },
+    {
+      "id": "france-2002",
+      "title": "Title with six races to go",
+      "stat": "11",
+      "statLabel": "Wins in 2002",
+      "text": "Schumacher won the 2002 French Grand Prix from second on the grid, one of 11 victories that season. That afternoon at Magny-Cours he clinched the championship with six rounds still remaining — the earliest wrap-up of his Ferrari years.",
+      "imageId": "msc-f2004-2004"
+    },
+    {
+      "id": "china-2006",
+      "title": "The last victory",
+      "stat": "72nd",
+      "statLabel": "And final F1 win",
+      "text": "Schumacher’s last Formula 1 victory was the 2006 Chinese Grand Prix, won from sixth on the grid in Shanghai. It was his seventh win of that final Ferrari season, and the 72nd of his career with the team.",
+      "imageId": "msc-248-monaco-2006"
+    },
+    {
+      "id": "spain-1996",
+      "title": "First win in red",
+      "stat": "1996",
+      "statLabel": "Spanish Grand Prix",
+      "text": "Schumacher’s first victory for Ferrari came in the rain at the 1996 Spanish Grand Prix, from third on the grid. It was the first of three wins in his debut season in red, after two titles with Benetton.",
+      "imageId": "msc-f2001-spain-2001"
+    },
+    {
+      "id": "monza-2006",
+      "title": "A home win, late in the story",
+      "stat": "P1",
+      "statLabel": "Monza, 10 September 2006",
+      "text": "In his final season with Ferrari, Schumacher won the 2006 Italian Grand Prix from second on the grid. A home victory at Monza, two races before his last career win in China.",
+      "imageId": "msc-248-brazil-2006"
+    },
+    {
+      "id": "spa-2004",
+      "title": "The fifth title, at Spa",
+      "stat": "P2",
+      "statLabel": "2004 Belgian Grand Prix",
+      "text": "A second place at the 2004 Belgian Grand Prix was enough to wrap up Schumacher’s fifth straight title with Ferrari — and his seventh World Championship overall — with four races still on the calendar.",
+      "imageId": "msc-f2004-2004"
+    },
+    {
+      "id": "hungary-2001",
+      "title": "Hungary seals number four",
+      "stat": "P1",
+      "statLabel": "From pole, 19 August 2001",
+      "text": "Schumacher won the 2001 Hungarian Grand Prix from pole. That result clinched his second World Championship with Ferrari, and fourth overall, with four races still to run. He finished the year with nine wins and 123 points.",
+      "imageId": "msc-f2001-spain-2001"
+    },
+    {
+      "id": "constructors-six",
+      "title": "Six constructors’ crowns",
+      "stat": "6",
+      "statLabel": "Ferrari titles, 1999–2004",
+      "text": "While Schumacher was at Ferrari, the team won six consecutive constructors’ championships, from 1999 through 2004. The 1999 crown came in the year he missed six races after injury; the next five arrived alongside his own drivers’ titles.",
+      "imageId": "msc-f1-2000-suzuka-trophy"
+    },
+    {
+      "id": "suzuka-2003",
+      "title": "The closest of the five",
+      "stat": "93",
+      "statLabel": "Points in 2003",
+      "text": "Schumacher finished only eighth at the 2003 Japanese Grand Prix, having started 14th, and still won the championship. His 93 points and six wins that year made 2003 the tightest of his five Ferrari titles.",
+      "imageId": "msc-2003-silverstone"
+    },
+    {
+      "id": "brazil-2006",
+      "title": "The last race in red",
+      "stat": "P4",
+      "statLabel": "São Paulo, 22 October 2006",
+      "text": "Schumacher’s final Grand Prix for Ferrari was the 2006 Brazilian Grand Prix. He finished fourth after starting tenth, and second in the championship with 121 points and seven wins — the end of eleven seasons in red.",
+      "imageId": "msc-248-brazil-2006"
+    },
+    {
+      "id": "usa-2006",
+      "title": "Indianapolis, 2006",
+      "stat": "P1",
+      "statLabel": "From pole in the United States",
+      "text": "Schumacher won the 2006 United States Grand Prix from pole at Indianapolis, one of seven victories in his last Ferrari season. He had also won the 2005 race there — his only victory of that year.",
+      "imageId": "msc-2006-indianapolis"
+    }
+  ]
+}

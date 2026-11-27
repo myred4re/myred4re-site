@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>myred4re — A daily Ferrari fan journal</title>
+  <meta name="description" content="A fan-made daily journal of Ferrari cars, Formula 1 results, and news. Not affiliated with Ferrari S.p.A.">
+  <meta name="theme-color" content="#0b0b0c">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://thumb.wikimedia.org">
+  <link rel="preconnect" href="https://api.jolpi.ca">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#today">myred4re</a>
+      <nav aria-label="Primary">
+        <a href="#today">Today</a>
+        <a href="#race">F1</a>
+        <a href="#schumacher">Schumacher</a>
+        <a href="#standings">Standings</a>
+        <a href="#news">News</a>
+        <a class="nav-contest" href="https://docs.google.com/spreadsheets/d/1dDC9BjwfpbBHliOcSksPSaKT17BsBTjmkWoNb6aO7V0/edit?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="F1 Family Contest, opens in a new tab">Contest</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="today" aria-labelledby="hero-name">
+      <div class="hero-media">
+        <img id="hero-image" alt="" width="1920" height="1080">
+        <div class="hero-shade" aria-hidden="true"></div>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span id="hero-date"></span> · <span id="hero-kicker">Ferrari of the day</span></p>
+        <h1 id="hero-name">Loading…</h1>
+        <p class="hero-sub" id="hero-sub"></p>
+      </div>
+      <p class="hero-credit" id="hero-credit"></p>
+    </section>
+
+    <div class="wrap">
+      <section class="fact-panel" id="model" aria-labelledby="fact-heading">
+        <div class="fact-kicker">The car</div>
+        <h2 id="fact-heading">A closer look</h2>
+        <p class="fact-body" id="fact-body"></p>
+      </section>
+
+      <section class="section schumacher-section" id="schumacher" aria-labelledby="schumacher-heading">
+        <div class="section-head">
+          <p class="eyebrow">Michael Schumacher · Ferrari, 1996–2006</p>
+          <h2 id="schumacher-heading">A moment in red</h2>
+          <p class="section-note">A rotating look at his Ferrari years — wins, titles, and famous afternoons, checked against official championship results.</p>
+        </div>
+        <article class="card schumacher-card">
+          <div class="schumacher-visual">
+            <img id="schumacher-image" alt="" width="640" height="400">
+          </div>
+          <div class="schumacher-copy">
+            <p class="card-label" id="schumacher-kicker">Schumacher at Ferrari</p>
+            <p class="schumacher-stat" id="schumacher-stat"></p>
+            <p class="schumacher-stat-label" id="schumacher-stat-label"></p>
+            <h3 id="schumacher-title">Loading…</h3>
+            <p class="fact-body" id="schumacher-text"></p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" id="race" aria-labelledby="race-heading">
+        <div class="section-head">
+          <p class="eyebrow">Scuderia Ferrari · 2026</p>
+          <h2 id="race-heading">Race desk</h2>
+        </div>
+        <a class="card contest-card" id="family-contest" href="https://docs.google.com/spreadsheets/d/1dDC9BjwfpbBHliOcSksPSaKT17BsBTjmkWoNb6aO7V0/edit?usp=sharing" target="_blank" rel="noopener noreferrer">
+          <p class="card-label">Family pick ’em</p>
+          <h3>F1 Family Contest</h3>
+          <p class="card-meta">Rob, his son Connor, and daughter-in-law Amanda pick the winner of every Grand Prix. Connor keeps the season standings.</p>
+          <p class="contest-cta">Open the standings <span aria-hidden="true">↗</span></p>
+        </a>
+        <div class="race-grid">
+          <article class="card" id="last-race-card">
+            <p class="card-label">Latest race</p>
+            <h3 id="last-race-title">Loading results…</h3>
+            <p class="card-meta" id="last-race-meta"></p>
+            <p class="winner-line" id="last-race-winner"></p>
+            <div class="driver-results" id="ferrari-results"></div>
+          </article>
+          <article class="card" id="next-race-card">
+            <p class="card-label">Next up</p>
+            <h3 id="next-race-title">Loading calendar…</h3>
+            <p class="card-meta" id="next-race-meta"></p>
+            <p class="countdown" id="next-race-countdown"></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="standings" aria-labelledby="standings-heading">
+        <div class="section-head">
+          <p class="eyebrow">Championship</p>
+          <h2 id="standings-heading">Standings</h2>
+          <p class="section-note" id="standings-note"></p>
+        </div>
+        <div class="standings-grid">
+          <article class="card">
+            <p class="card-label">Constructors</p>
+            <div id="constructor-standings" class="table-wrap"></div>
+          </article>
+          <article class="card">
+            <p class="card-label">Ferrari drivers</p>
+            <div id="driver-standings" class="table-wrap"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="news" aria-labelledby="news-heading">
+        <div class="section-head">
+          <p class="eyebrow">Headlines</p>
+          <h2 id="news-heading">Ferrari in the news</h2>
+          <p class="section-note" id="news-note"></p>
+        </div>
+        <div id="schumacher-news-wrap" class="schumacher-news-wrap" hidden>
+          <p class="card-label">Schumacher watch</p>
+          <div id="schumacher-news-list" class="news-list"></div>
+        </div>
+        <div id="news-list" class="news-list"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand">myred4re</p>
+      <p class="disclaimer">Fan site, not affiliated with Ferrari S.p.A. Ferrari, the prancing horse, and all related marks are trademarks of their owners. Car photographs come from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a> and remain under their individual licenses; today’s image credit appears on the photograph. Formula 1 results are loaded live from the <a href="https://jolpica.github.io/jolpica-f1/">Jolpica F1 API</a> (Ergast-compatible). Headlines are gathered from public news RSS feeds and link out to the original publishers. A rotating card honors Michael Schumacher’s years at Ferrari; figures are checked against official championship results.</p>
+      <p class="footer-meta">The featured car rotates daily (America/New_York). Race results update when you open the page. News is refreshed about once a day.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
