@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:25:37Z",
+  "updated": "2026-12-16T10:36:50Z",
   "source": "Google News RSS: Ferrari F1/Scuderia (7 days) and Michael Schumacher (14 days)",
   "items": [
     {
@@ -8,6 +8,14 @@
       "source": "Formula 1",
       "published": "2026-12-14T17:24:00Z",
       "publishedRaw": "Mon, 14 Dec 2026 17:24:00 GMT",
+      "topic": "ferrari"
+    },
+    {
+      "title": "Fred Vasseur resigns from Ferrari F1 team principal role - Motorsport.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWkdKSTljZ1BVT3RzdWpqRjFrOWhrYkUyY2xSNEFBQ2hLWWl0eUZHMHRGVUM0U3V1YjVKVHVaOGFxWWNid0g4MGlDaDVvM2FBd1ZtUVNuZU5GTVJ3NlF0NGdralRvclZRbm1vcUg4dzA3QnZBOERhajZ3cWt0a3pmVDBicW9pR3ZUOGJGUms0RDdOVWZpeTBwTGZEZ0o2UzBNLVMw?oc=5",
+      "source": "Motorsport.com",
+      "published": "2026-12-14T09:46:02Z",
+      "publishedRaw": "Mon, 14 Dec 2026 09:46:02 GMT",
       "topic": "ferrari"
     },
     {
@@ -27,22 +35,6 @@
       "topic": "ferrari"
     },
     {
-      "title": "Vasseur resigns as Ferrari F1 team principal - Autosport",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGsxaGJYZklsYU84Rmw5a21iOW9ZM1BBLUNPcWdsRUZJYU8xc0l2M1lROFVneUROaFBLN21PUlhaYUgzZVpieFJyMldveWJ3cktHdnR3Y2NFQ04zYzFpUHVCLVFVVDA5Tzl5QUJScDlOallzbTJ5TkktVFQ5RWJSNlh4Yl9RQ2c3Uk05a1R4S0tiQUIzdElUUF9ZMnN3d1hZa1E?oc=5",
-      "source": "Autosport",
-      "published": "2026-12-14T09:40:57Z",
-      "publishedRaw": "Mon, 14 Dec 2026 09:40:57 GMT",
-      "topic": "ferrari"
-    },
-    {
-      "title": "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal? - Motorsport.com",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRWMxU1daLTM1UGhpTzdFejZCeU9xUXBMU09MS0N1TnFjcmtka0JpNjAtRGMtZmVVaDQ5WWFLZUFzSWJjUC1Ga0JvbUxXOUJEb2J1dGZybzhEUkROV2Z3X1JsSkhXM0xscms4THJzUVJNNk5sSnF4a1d4ZkZaNDhhZEpDNWI5RTZOTTVQdlN0Rm9lVDIyUUpjNHBrZWtERTNaaER2dWpjWmhEYUhlMHBiX3IxNmZrdC1KQ1AzWElGTE16b2M?oc=5",
-      "source": "Motorsport.com",
-      "published": "2026-12-14T13:44:47Z",
-      "publishedRaw": "Mon, 14 Dec 2026 13:44:47 GMT",
-      "topic": "ferrari"
-    },
-    {
       "title": "Fred Vasseur resigns as Ferrari F1 team principal with immediate effect - The Athletic - The New York Times",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMmdIc185dVNFTjhtLWVMOUYtVk9LQzlfeVlvTEctMVQ4NEN0YUZHNmpQQjlaY0gxYVkzaUlfUk92VjZ3UEpmWkp0Q0t3MWNmSFlVV0pDWjF5WlNKV0JPdlJXTHhfVWhGRUVBRHFfcnh4a1VhUWhDSGR4OVN0RTV5WUFuNXpFS1BnLWxNSWV3T3FhbWtLTGc?oc=5",
       "source": "The New York Times",
@@ -59,67 +51,11 @@
       "topic": "ferrari"
     },
     {
-      "title": "Ferrari's Next Team Principal: Meet the Three Names Linked After Fred Vasseur's Resignation - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVEE2dHhRd2QyVThLeHRxQkRYUlMzREdxQWVPVWw5dF9xRW03ZWJfclE3cUxlWjMwV291cjdzQXRSRkRzcDdLMmhJeEpsZl9XSG9fUUVhODJMUWwxOHRRSFVFdTcyNno4UjdkT3lEWHNlbkJHWU1fdjdNYkJ2cEVhYWU2ZVdKRWdSZldJVHJ3?oc=5",
+      "title": "Ferrari Accepts Fred Vasseur\u2019s Resignation as F1 Team Boss\u2014CEO Benedetto Vigna Takes Over - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2NfbnVHSUEtc1MtbTBhbURzWlRFUlJYajlCMVA0eTBYcEluemU1b0pSengxdUZjTVp1VmZ0N0w0RzZFc3dLOWU4cW1LYnhrdTBpLURkUEwzbTNfZXlfM19VUUN0NlhubzcwdVJYa0k5bWhPdWdIem1vMDdmOGJzOVBsajV3QVZLTlh3RVBjXzZfWjlKM2x3?oc=5",
       "source": "Yahoo Sports",
-      "published": "2026-12-14T14:40:47Z",
-      "publishedRaw": "Mon, 14 Dec 2026 14:40:47 GMT",
-      "topic": "ferrari"
-    },
-    {
-      "title": "Fred Vasseur: \"Quite obvious\" where Ferrari must improve for F1 2027 - Motorsport.com",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdzloM3dFTHRtV1FueWU0Y0Q3Y2UzU2pZNzN3djA1VmVsWjRCSWIzaWJ1SkpiYXdaTUdCczMwTDdNWnN5SVZrTU9qNm1ESnBiT0R3RUs2R0JqYTAwVnZTQ3d2cmx4d2ZsVUk4QmIya0tJTnVtU0Iyel9UQmlobElPZjdhSUt3cFhfbFNaRnVzTTVtczRERF9FWERhTXpzZnRtMWQ0RUZtMG9qSlBvMm80?oc=5",
-      "source": "Motorsport.com",
-      "published": "2026-12-10T09:05:23Z",
-      "publishedRaw": "Thu, 10 Dec 2026 09:05:23 GMT",
-      "topic": "ferrari"
-    },
-    {
-      "title": "Could Christian Horner manage F1\u2019s \u2018impossible job\u2019 and take Ferrari back to the top? - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2VHZjR2YlktVGsxN2FiNGV4X3lPc1MzVVhrMnJoYWkyWVREOWF0MWlBUzdRRG9kSmt5VF9yS05idlhkdnlheHd4U2dFVnkwWk43X0ZUT1RHSThlNkMtczVYTDhDQlRWVEM0XzB5bG9mdTZiVHpMM0xObldRU2dsTXlzbGQzVzRmMWFhQ0FzU1RnSEVwWnlWRm1FdFpvX2I5ZV82Vk5B?oc=5",
-      "source": "The New York Times",
-      "published": "2026-12-14T15:06:14Z",
-      "publishedRaw": "Mon, 14 Dec 2026 15:06:14 GMT",
-      "topic": "ferrari"
-    },
-    {
-      "title": "Why Fred Vasseur quit Ferrari -- and is Christian Horner the answer? - ESPN",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWEwRHE5SHBxbVVIeURJV2ZxMHNnaFBvMXlWdlRiNk01eUxFMHVSQXJSdUdHVnhPM0ZaTVFnWlZHX3E5aENMd3pZUGZ6ek9sMm1jc3hiQ3JGYmhaM1NQV1ZsTmpDT2xQR0JGYmhGVDdmU0I5bG40LW42ZmN4am0xbnlib3RMLVlPb3FWSmVn?oc=5",
-      "source": "ESPN",
-      "published": "2026-12-14T12:54:00Z",
-      "publishedRaw": "Mon, 14 Dec 2026 12:54:00 GMT",
-      "topic": "ferrari"
-    },
-    {
-      "title": "Ferrari Is Thinking of Horner and Stella to Replace Vasseur - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLVFMWUI2bDZqaGJTMFM3WEoyMFNrZm9pQzJZQnBZeEdRNmJ2Y2hDQmxzQzlMTkZpVTVEaW5sYVEzZFc2eHBxUjk2SThBb1EzWHhnd2QzMGlILVdsMDZJMl9Ya0ZwaUlaTzFnaGw3Y200TmZCN0lsX3JfWHpxalh4SlVrX051RmttVDFoTHF3VVJaajEz?oc=5",
-      "source": "Yahoo Sports",
-      "published": "2026-12-15T03:08:00Z",
-      "publishedRaw": "Tue, 15 Dec 2026 03:08:00 GMT",
-      "topic": "ferrari"
-    },
-    {
-      "title": "Our verdict on Vasseur's sudden Ferrari F1 exit - The Race",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ3ptUU53RkJObnlZSUhPSW5PdEdoR2xQVjY0TGNpWVA3bjNxa3UzNzBiRlZMdDVtaXlSaG5LUnZucXgtNWFJMHhNYV9LLTBNR24zV2xsYnExR01pOXZyUFVKeDNSMjc0YVNLVE5SNEtYS3NYUWRQaU1jZ2tSVnVQYU9ha3lhbExGSVpOTVl1NA?oc=5",
-      "source": "The Race",
-      "published": "2026-12-14T10:33:12Z",
-      "publishedRaw": "Mon, 14 Dec 2026 10:33:12 GMT",
-      "topic": "ferrari"
-    },
-    {
-      "title": "The statistics from Vasseur\u2019s four-season reign at Ferrari - Formula 1",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPY2dKWVlLU1pjQXNncndvTk1NNmlIcEdDejJUNWRSd2JuMlZhRkdwTWxYY3R0a2o4OWlwXzlnOVBRazhvOURoQkl3RndaSVliWGhhMXRZb1dodUUtd205VnpvN2hWSm96UzZhVmpkeTROTjRHRDBvY0hTWWs4ZTNqWHdNM2tlWHJPVy1acERTT3l2R01SVUVwMU5UOU83U0VveFF3dEZYSjBnbkM2cUZXT0Nxb0s1UUFXbUc3X0pBaXRsU2NpdnBKQm9lZmhfOElyUDExbXVMYnQ1U1Y4TXp4ZEZ3OA?oc=5",
-      "source": "Formula 1",
-      "published": "2026-12-14T12:59:00Z",
-      "publishedRaw": "Mon, 14 Dec 2026 12:59:00 GMT",
-      "topic": "ferrari"
-    },
-    {
-      "title": "The options Ferrari has to replace Vasseur - The Race",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNWc0aFIxejVMTVRySl9sZ2xlMFlzVHRGaGt2N05lWmVCTUxieWs2b3hFTWVJaWJRRk9PU3ZhQVFOR1hvWHdkeFBpMG0zOGsxUklDdExXVmhnYVlkaURjMGNmYWZBa19NRnZyN0oxYzBfZmFvR0IwSW1KQzFfVTZaTXpZZVh3SzJRY1Bv?oc=5",
-      "source": "The Race",
-      "published": "2026-12-14T17:33:14Z",
-      "publishedRaw": "Mon, 14 Dec 2026 17:33:14 GMT",
+      "published": "2026-12-14T09:25:10Z",
+      "publishedRaw": "Mon, 14 Dec 2026 09:25:10 GMT",
       "topic": "ferrari"
     },
     {
@@ -131,12 +67,68 @@
       "topic": "ferrari"
     },
     {
-      "title": "This Porsche Carrera GT Was Often Driven By F1 Legend Michael Schumacher. Now It\u2019s up for Grabs. - Robb Report",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd0hNS2ZZRTJ3Q3lCb0syWmM5X0kwQ2ZEQnpGdzNfdklWeHpxQ0x0OG82ak9BcTJ5R2p5TlRQMWxDYlRFR2ZRRldVODJaVk1CZVVISERtVWhOUUktWXlyM3VvSVRUbHdCRjVlRWRhVlBkNE81OFlMYUlNWWxjV2RMSnptVlZudkJZSWlWS3RSWHVPZVN0eHRv?oc=5",
-      "source": "Robb Report",
-      "published": "2026-12-07T13:00:00Z",
-      "publishedRaw": "Mon, 07 Dec 2026 13:00:00 GMT",
-      "topic": "schumacher"
+      "title": "Who could be the candidates to replace Fred Vasseur as Ferrari F1 team principal? - Motorsport.com",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRWMxU1daLTM1UGhpTzdFejZCeU9xUXBMU09MS0N1TnFjcmtka0JpNjAtRGMtZmVVaDQ5WWFLZUFzSWJjUC1Ga0JvbUxXOUJEb2J1dGZybzhEUkROV2Z3X1JsSkhXM0xscms4THJzUVJNNk5sSnF4a1d4ZkZaNDhhZEpDNWI5RTZOTTVQdlN0Rm9lVDIyUUpjNHBrZWtERTNaaER2dWpjWmhEYUhlMHBiX3IxNmZrdC1KQ1AzWElGTE16b2M?oc=5",
+      "source": "Motorsport.com",
+      "published": "2026-12-14T13:44:47Z",
+      "publishedRaw": "Mon, 14 Dec 2026 13:44:47 GMT",
+      "topic": "ferrari"
+    },
+    {
+      "title": "Fred Vasseur quits as Ferrari F1 boss after season of struggles for Hamilton, Leclerc - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNXy03RDUyZlpyY09MUURkSUphUzJJSVowdGNwWFRMVmNPVGF5M1prNzE0b0VXendSaFRVU3loZkxtbkVSQVRzbEVROGcyVkNiczlCN3dVdmpua2RzLWZ5Y19GT3lPQW1lMXFkTnRWWFBnWi1helF3N21QWUthNnBvd2VYUlJNaXRaX2U0STJwQUJMTmF1V3I3Uk5RWXFaemlEZEow?oc=5",
+      "source": "ESPN",
+      "published": "2026-12-14T11:00:00Z",
+      "publishedRaw": "Mon, 14 Dec 2026 11:00:00 GMT",
+      "topic": "ferrari"
+    },
+    {
+      "title": "Could Christian Horner manage F1\u2019s \u2018impossible job\u2019 and take Ferrari back to the top? - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR2VHZjR2YlktVGsxN2FiNGV4X3lPc1MzVVhrMnJoYWkyWVREOWF0MWlBUzdRRG9kSmt5VF9yS05idlhkdnlheHd4U2dFVnkwWk43X0ZUT1RHSThlNkMtczVYTDhDQlRWVEM0XzB5bG9mdTZiVHpMM0xObldRU2dsTXlzbGQzVzRmMWFhQ0FzU1RnSEVwWnlWRm1FdFpvX2I5ZV82Vk5B?oc=5",
+      "source": "The New York Times",
+      "published": "2026-12-14T15:06:14Z",
+      "publishedRaw": "Mon, 14 Dec 2026 15:06:14 GMT",
+      "topic": "ferrari"
+    },
+    {
+      "title": "Our verdict on Vasseur's sudden Ferrari F1 exit - The Race",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ3ptUU53RkJObnlZSUhPSW5PdEdoR2xQVjY0TGNpWVA3bjNxa3UzNzBiRlZMdDVtaXlSaG5LUnZucXgtNWFJMHhNYV9LLTBNR24zV2xsYnExR01pOXZyUFVKeDNSMjc0YVNLVE5SNEtYS3NYUWRQaU1jZ2tSVnVQYU9ha3lhbExGSVpOTVl1NA?oc=5",
+      "source": "The Race",
+      "published": "2026-12-14T10:33:12Z",
+      "publishedRaw": "Mon, 14 Dec 2026 10:33:12 GMT",
+      "topic": "ferrari"
+    },
+    {
+      "title": "Fred Vasseur: \"Quite obvious\" where Ferrari must improve for F1 2027 - Motorsport.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdzloM3dFTHRtV1FueWU0Y0Q3Y2UzU2pZNzN3djA1VmVsWjRCSWIzaWJ1SkpiYXdaTUdCczMwTDdNWnN5SVZrTU9qNm1ESnBiT0R3RUs2R0JqYTAwVnZTQ3d2cmx4d2ZsVUk4QmIya0tJTnVtU0Iyel9UQmlobElPZjdhSUt3cFhfbFNaRnVzTTVtczRERF9FWERhTXpzZnRtMWQ0RUZtMG9qSlBvMm80?oc=5",
+      "source": "Motorsport.com",
+      "published": "2026-12-10T09:05:23Z",
+      "publishedRaw": "Thu, 10 Dec 2026 09:05:23 GMT",
+      "topic": "ferrari"
+    },
+    {
+      "title": "Why Fred Vasseur quit Ferrari -- and is Christian Horner the answer? - ESPN",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWWEwRHE5SHBxbVVIeURJV2ZxMHNnaFBvMXlWdlRiNk01eUxFMHVSQXJSdUdHVnhPM0ZaTVFnWlZHX3E5aENMd3pZUGZ6ek9sMm1jc3hiQ3JGYmhaM1NQV1ZsTmpDT2xQR0JGYmhGVDdmU0I5bG40LW42ZmN4am0xbnlib3RMLVlPb3FWSmVn?oc=5",
+      "source": "ESPN",
+      "published": "2026-12-14T12:54:00Z",
+      "publishedRaw": "Mon, 14 Dec 2026 12:54:00 GMT",
+      "topic": "ferrari"
+    },
+    {
+      "title": "The statistics from Vasseur\u2019s four-season reign at Ferrari - Formula 1",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPY2dKWVlLU1pjQXNncndvTk1NNmlIcEdDejJUNWRSd2JuMlZhRkdwTWxYY3R0a2o4OWlwXzlnOVBRazhvOURoQkl3RndaSVliWGhhMXRZb1dodUUtd205VnpvN2hWSm96UzZhVmpkeTROTjRHRDBvY0hTWWs4ZTNqWHdNM2tlWHJPVy1acERTT3l2R01SVUVwMU5UOU83U0VveFF3dEZYSjBnbkM2cUZXT0Nxb0s1UUFXbUc3X0pBaXRsU2NpdnBKQm9lZmhfOElyUDExbXVMYnQ1U1Y4TXp4ZEZ3OA?oc=5",
+      "source": "Formula 1",
+      "published": "2026-12-14T12:59:00Z",
+      "publishedRaw": "Mon, 14 Dec 2026 12:59:00 GMT",
+      "topic": "ferrari"
+    },
+    {
+      "title": "Ferrari to name Fred Vasseur's successor before 2027 season as team principal steps down - Motorsport.com",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRVJQUUtNQktZRUxOU1Btdkt3UXdnZ0xSX05XMzFieXVyRjg2SFRZbHZKMmdZZjdBeVVCUFBuc0RaWGd1UkJzbmM5YzlZWEdGcEt5dl9XV1pvZ2c1a2Nqb2YySEp3dktzVGVFamQzLVJTaWJhdnhGTVZhcEk5S0x4NDhYeXdBSzVYcDFIcnFsU0ZnSXhCYmx6cHVHMVBNaDhnRDc5N05td0ZTSW1FVkxGNl8tOG5RWGpWOWdsUUU1S1dubHRUeWlzSGtwYkM?oc=5",
+      "source": "Motorsport.com",
+      "published": "2026-12-14T09:31:59Z",
+      "publishedRaw": "Mon, 14 Dec 2026 09:31:59 GMT",
+      "topic": "ferrari"
     },
     {
       "title": "McLaren sells future 2027 F1 car at auction for over $9m - Formula 1",
@@ -144,6 +136,14 @@
       "source": "Formula 1",
       "published": "2026-12-11T16:46:00Z",
       "publishedRaw": "Fri, 11 Dec 2026 16:46:00 GMT",
+      "topic": "schumacher"
+    },
+    {
+      "title": "This Porsche Carrera GT Was Often Driven By F1 Legend Michael Schumacher. Now It\u2019s up for Grabs. - Robb Report",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd0hNS2ZZRTJ3Q3lCb0syWmM5X0kwQ2ZEQnpGdzNfdklWeHpxQ0x0OG82ak9BcTJ5R2p5TlRQMWxDYlRFR2ZRRldVODJaVk1CZVVISERtVWhOUUktWXlyM3VvSVRUbHdCRjVlRWRhVlBkNE81OFlMYUlNWWxjV2RMSnptVlZudkJZSWlWS3RSWHVPZVN0eHRv?oc=5",
+      "source": "Robb Report",
+      "published": "2026-12-07T08:00:00Z",
+      "publishedRaw": "Mon, 07 Dec 2026 08:00:00 GMT",
       "topic": "schumacher"
     },
     {
@@ -155,27 +155,11 @@
       "topic": "schumacher"
     },
     {
-      "title": "Michael Schumacher-linked 2004 Porsche Carrera GT heads to auction - Motorsport.com",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWkswMEw2bjVDWmNGVEszZVd2UUU0Ukltel9ucnUxUFdSTkxscnV5QlhQQVUwSVNVcUZoVDA4cExiZFk2QWk5QXRoLUNxYmw1OGxOTjV6THhFSEZyWHVnbU5TckdHZW5LNGFETjZsejZiQkNYdXplQ213VXZ5N3JiNzJWdmtKS0dZX1BsXzBqbk9FSHFNSWJNRHptQ0Y0QmREV1ZCS293SXhCNnNFdy12anJJODFWYzRCUEpwX0hEOFlsVnFYVm1oWHhPYjZhVGJ4NjRNbG1qU0V3MjhuNXZlVV9MYw?oc=5",
-      "source": "Motorsport.com",
-      "published": "2026-12-04T08:00:00Z",
-      "publishedRaw": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "topic": "schumacher"
-    },
-    {
       "title": "Here\u2019s Your Chance to Own the Porsche Carrera GT Secretly Purchased by Michael Schumacher - Hagerty",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORnBNLXJKN3g5d29jNnpQaEwxQkJkMmhmNGU4ME4xdTFVU09kdm5NYVdLcXlFNVMwTWtrY1hFTFFiOHBZaFoxdjE0WjRwYVhoX2U0SVhyMzk5VVl5Z0xXTUlGbmRuRnpxMUZNenpUcnJSMVJNVnRDWnpzZy1qWXlJMS1qY0ZkRFZNTElHWTFTUQ?oc=5",
       "source": "Hagerty",
       "published": "2026-12-09T15:07:00Z",
       "publishedRaw": "Wed, 09 Dec 2026 15:07:00 GMT",
-      "topic": "schumacher"
-    },
-    {
-      "title": "FIA warned Formula 1 could return to the \u2018Michael Schumacher era\u2019 with 2030 V8 engines - F1 Oversteer",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaHlfaWM3QmtKbXhzTjc4YUhxSGdjMUMyalRnSG45RFVEV2YyWWg5TUdvRXd3dkhGc0t3THpjZnZKZksyRkY0aEp2OWIzZEQtQlh0U0wwZ2RZNFdJekN3MC1DVzRIX2ZfQjV4MUEyTjRZa3ZfTlpybW1nSU51N2IxYXA4UFJSX0ZNY3k3SFJfVE5uem5VWFFwNC1RV0hQYXNSdzUteTdGamw3eDgtajJ3N2R4N2ZCNjEyR1E?oc=5",
-      "source": "F1 Oversteer",
-      "published": "2026-12-13T16:00:00Z",
-      "publishedRaw": "Sun, 13 Dec 2026 16:00:00 GMT",
       "topic": "schumacher"
     },
     {
@@ -187,11 +171,27 @@
       "topic": "schumacher"
     },
     {
+      "title": "Top 10: The drivers with the highest win percentages in F1 history - PlanetF1",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hSUJyX04yOVpiZ1hOMWRpNU9UNjZBVU92QnZ6UnZOd0wyMmpNSVJzeGZjYUFBZXM2R0NUYllzTmVTSXF0WUVUUzllejRha0NYME9CWVp4T0h4dnhRRDlzT21Gc0tvemxyLXBzOVF4RkZ3MUhCRlE?oc=5",
+      "source": "PlanetF1",
+      "published": "2026-12-06T08:00:00Z",
+      "publishedRaw": "Sun, 06 Dec 2026 08:00:00 GMT",
+      "topic": "schumacher"
+    },
+    {
       "title": "Jordan Signed Michael Schumacher for Just One Race in 1991 After Bertrand Gachot Was Jailed in London - AOL.com",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPckdnRWFVOTJvTTVZQ01mem1zYjVQZmJKSkEwMnVfQ1JleEtXQVlJanBTbG5pYUlYaFphOG1ReDBzWEZtSklpOFhUbm5tczNZRGFoXzdwVWJNY0JfUDEyN1M3TG54Z3M1RjNTSnlNRk1EMGF1NzA4WGExZTFqYU5KV1JYcGg4RW9v?oc=5",
       "source": "AOL.com",
       "published": "2026-12-12T12:07:00Z",
       "publishedRaw": "Sat, 12 Dec 2026 12:07:00 GMT",
+      "topic": "schumacher"
+    },
+    {
+      "title": "The all-time F1 winners' list after the 2026 Abu Dhabi Grand Prix - Crash.net",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kX2RDTkptb1R6Uy1sNkk5VDlSSmlGMlROMm1sUXBzcHF5LVFNT3c2UDctNHJnSFlkV0NYajlPUlNmNzVBaEJ0ckRyRk1ndnpRTUhWMWtieXhLTEM0UmNFVVJQa2RlVENfYWxPdzE2elhCZw?oc=5",
+      "source": "Crash.net",
+      "published": "2026-12-07T08:00:00Z",
+      "publishedRaw": "Mon, 07 Dec 2026 08:00:00 GMT",
       "topic": "schumacher"
     }
   ]
